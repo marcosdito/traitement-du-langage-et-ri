@@ -1,0 +1,11 @@
+record
+magnet
+tape
+inform
+interchang
+cpi
+nrzi
+revis
+propos
+american
+standard

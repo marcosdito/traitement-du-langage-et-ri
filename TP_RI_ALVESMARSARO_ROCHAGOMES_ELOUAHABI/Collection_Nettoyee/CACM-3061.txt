@@ -1,0 +1,5 @@
+simul
+dynam
+sequenti
+search
+algorithm

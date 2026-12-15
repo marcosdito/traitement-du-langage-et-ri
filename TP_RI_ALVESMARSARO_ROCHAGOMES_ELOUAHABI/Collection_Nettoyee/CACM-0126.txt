@@ -1,0 +1,5 @@
+squar
+fit
+orthogon
+polynomi
+algorithm

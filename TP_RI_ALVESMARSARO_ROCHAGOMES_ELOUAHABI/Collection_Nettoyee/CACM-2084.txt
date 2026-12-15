@@ -1,0 +1,7 @@
+note
+complement
+inher
+ambigu
+context
+free
+languag

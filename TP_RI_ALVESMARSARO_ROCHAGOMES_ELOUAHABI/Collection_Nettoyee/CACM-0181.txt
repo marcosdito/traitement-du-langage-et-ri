@@ -1,0 +1,6 @@
+evalu
+hermit
+polynomi
+hn
+recurs
+algorithm

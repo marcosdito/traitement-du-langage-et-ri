@@ -1,0 +1,7 @@
+solut
+linear
+program
+variabl
+implicit
+enumer
+algorithm

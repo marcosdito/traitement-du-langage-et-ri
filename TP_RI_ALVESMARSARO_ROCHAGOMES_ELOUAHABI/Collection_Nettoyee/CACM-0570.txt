@@ -1,0 +1,4 @@
+simpson
+rule
+integr
+algorithm

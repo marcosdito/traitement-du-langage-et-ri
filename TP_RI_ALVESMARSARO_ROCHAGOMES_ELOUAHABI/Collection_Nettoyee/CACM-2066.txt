@@ -1,0 +1,5 @@
+algol
+construct
+procedur
+paramet
+procedur

@@ -1,0 +1,6 @@
+note
+ascii
+octal
+code
+tabl
+standard

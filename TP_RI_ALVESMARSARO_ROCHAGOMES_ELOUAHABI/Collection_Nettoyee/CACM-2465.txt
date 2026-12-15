@@ -1,0 +1,6 @@
+gaussian
+quadratur
+formula
+bromwich
+integr
+algorithm

@@ -1,0 +1,7 @@
+legendr
+function
+kind
+real
+imaginari
+argument
+algorithm

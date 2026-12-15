@@ -1,0 +1,6 @@
+eigenvalu
+eigenvector
+real
+symmetr
+matrix
+algorithm

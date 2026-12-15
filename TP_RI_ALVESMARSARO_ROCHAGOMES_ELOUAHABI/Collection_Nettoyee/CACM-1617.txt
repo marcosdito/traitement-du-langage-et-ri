@@ -1,0 +1,5 @@
+eigenvalu
+eigenvector
+symmetr
+system
+algorithm

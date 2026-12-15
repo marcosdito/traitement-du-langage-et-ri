@@ -1,0 +1,5 @@
+comput
+chebyshev
+seri
+coeffici
+algorithm

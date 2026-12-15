@@ -1,0 +1,6 @@
+evalu
+legendr
+polynomi
+pn
+recurs
+algorithm

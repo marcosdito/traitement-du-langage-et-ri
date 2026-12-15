@@ -1,0 +1,4 @@
+vectorcardiograph
+diagnosi
+aid
+algol

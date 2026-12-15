@@ -1,0 +1,7 @@
+gener
+random
+number
+satisfi
+poisson
+distribut
+algorithm

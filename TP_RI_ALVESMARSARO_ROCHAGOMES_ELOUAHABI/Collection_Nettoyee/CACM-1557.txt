@@ -1,0 +1,4 @@
+symmetr
+group
+charact
+algorithm

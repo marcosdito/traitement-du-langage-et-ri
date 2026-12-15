@@ -1,0 +1,7 @@
+comput
+routin
+quadrat
+linear
+program
+problem
+algorithm

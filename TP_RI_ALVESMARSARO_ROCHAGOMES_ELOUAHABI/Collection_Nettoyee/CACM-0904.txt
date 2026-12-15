@@ -1,0 +1,4 @@
+fourier
+seri
+approxim
+algorithm

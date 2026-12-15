@@ -1,0 +1,7 @@
+root
+matrix
+pencil
+gener
+eigenvalu
+problem
+algorithm

@@ -1,0 +1,8 @@
+calcul
+optimum
+paramet
+altern
+direct
+implicit
+procedur
+algorithm

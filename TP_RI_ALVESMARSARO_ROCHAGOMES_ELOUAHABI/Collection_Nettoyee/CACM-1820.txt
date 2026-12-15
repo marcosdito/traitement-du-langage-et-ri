@@ -1,0 +1,4 @@
+gener
+random
+permut
+algorithm

@@ -1,0 +1,8 @@
+alcor
+group
+represent
+algol
+symbol
+comm
+acm
+corrigenda

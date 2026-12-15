@@ -1,0 +1,6 @@
+solut
+overdetermin
+system
+equat
+norm
+algorithm

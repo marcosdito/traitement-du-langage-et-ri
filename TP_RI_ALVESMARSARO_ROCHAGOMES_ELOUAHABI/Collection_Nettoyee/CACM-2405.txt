@@ -1,0 +1,5 @@
+linear
+system
+tridiagon
+matrix
+algorithm

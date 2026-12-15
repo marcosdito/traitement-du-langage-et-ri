@@ -1,0 +1,7 @@
+comment
+weight
+increment
+linear
+search
+scatter
+tabl

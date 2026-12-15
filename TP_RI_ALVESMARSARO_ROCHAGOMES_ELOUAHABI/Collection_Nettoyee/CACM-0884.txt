@@ -1,0 +1,6 @@
+orthogon
+polynomi
+squar
+surfac
+fit
+algorithm

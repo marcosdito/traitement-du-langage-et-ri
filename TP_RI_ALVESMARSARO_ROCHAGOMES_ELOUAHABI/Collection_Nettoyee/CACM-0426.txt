@@ -1,0 +1,4 @@
+term
+magic
+squar
+algorithm

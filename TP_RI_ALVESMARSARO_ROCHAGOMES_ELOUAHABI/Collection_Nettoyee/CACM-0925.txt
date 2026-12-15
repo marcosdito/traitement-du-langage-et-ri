@@ -1,0 +1,5 @@
+locat
+vector
+lexicograph
+order
+listalgorithm

@@ -1,0 +1,8 @@
+comment
+bit
+sequenc
+ascii
+serial
+bit
+data
+transmiss

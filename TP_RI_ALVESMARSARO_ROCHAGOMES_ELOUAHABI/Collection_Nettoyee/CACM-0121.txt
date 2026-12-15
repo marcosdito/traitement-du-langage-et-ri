@@ -1,0 +1,3 @@
+comput
+control
+label

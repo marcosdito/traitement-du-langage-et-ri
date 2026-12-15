@@ -1,0 +1,1 @@
+Generator of Random Numbers Satisfying the Poisson Distribution (Algorithm 369 $G5))

@@ -1,0 +1,9 @@
+comment
+algorithm
+verhelst
+convers
+limit
+entri
+decis
+tabl
+flowchart

@@ -1,0 +1,5 @@
+constrain
+exponenti
+curv
+fit
+algorithm

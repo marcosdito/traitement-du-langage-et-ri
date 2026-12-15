@@ -1,0 +1,4 @@
+recurs
+process
+algol
+translat

@@ -1,0 +1,4 @@
+fourier
+cosin
+integr
+algorithm

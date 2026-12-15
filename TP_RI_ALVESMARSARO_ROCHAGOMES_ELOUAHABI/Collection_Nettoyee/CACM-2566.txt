@@ -1,0 +1,9 @@
+exact
+cumul
+distribut
+kolmogorov
+smirnov
+statist
+small
+sampl
+algorithm

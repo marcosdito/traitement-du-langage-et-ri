@@ -1,0 +1,4 @@
+redund
+check
+algol
+program

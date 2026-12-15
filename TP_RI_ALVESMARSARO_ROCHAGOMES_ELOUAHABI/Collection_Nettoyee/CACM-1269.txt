@@ -1,0 +1,4 @@
+comput
+fourier
+coeffici
+algorithm

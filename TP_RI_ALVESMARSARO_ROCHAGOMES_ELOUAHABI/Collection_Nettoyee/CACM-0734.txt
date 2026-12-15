@@ -1,0 +1,6 @@
+newton
+interpol
+backward
+divid
+differ
+algorithm

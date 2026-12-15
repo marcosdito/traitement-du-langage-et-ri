@@ -1,0 +1,8 @@
+thread
+list
+construct
+combin
+algol
+machin
+assembli
+processor

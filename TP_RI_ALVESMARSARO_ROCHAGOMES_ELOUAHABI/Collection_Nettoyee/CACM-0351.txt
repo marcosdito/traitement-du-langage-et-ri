@@ -1,0 +1,6 @@
+invers
+finit
+segment
+hilbert
+matrix
+algorithm

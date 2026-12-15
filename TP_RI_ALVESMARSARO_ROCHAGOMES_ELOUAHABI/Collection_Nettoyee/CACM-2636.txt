@@ -1,0 +1,6 @@
+gener
+random
+correl
+normal
+variabl
+algorithm

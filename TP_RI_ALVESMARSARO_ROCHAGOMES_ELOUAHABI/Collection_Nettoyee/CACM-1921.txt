@@ -1,0 +1,8 @@
+algol
+convolut
+procedur
+base
+fast
+fourier
+transform
+algorithm

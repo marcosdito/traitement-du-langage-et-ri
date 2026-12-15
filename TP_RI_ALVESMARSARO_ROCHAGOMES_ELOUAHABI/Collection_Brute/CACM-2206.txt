@@ -1,0 +1,1 @@
+Exact Solution of Linear Equations Using Residue Arithmetic [F4] (Algorithm 406)

@@ -1,0 +1,10 @@
+decis
+rule
+improv
+effici
+solv
+linear
+program
+problem
+simplex
+algorithm

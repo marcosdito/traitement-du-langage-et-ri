@@ -1,0 +1,5 @@
+complet
+ellipt
+integr
+kind
+algorithm

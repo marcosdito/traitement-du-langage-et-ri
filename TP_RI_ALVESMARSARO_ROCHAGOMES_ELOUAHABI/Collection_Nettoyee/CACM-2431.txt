@@ -1,0 +1,7 @@
+discret
+linear
+approxim
+interv
+linear
+program
+algorithm

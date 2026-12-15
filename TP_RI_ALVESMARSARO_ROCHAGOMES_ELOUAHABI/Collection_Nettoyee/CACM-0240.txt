@@ -1,0 +1,5 @@
+process
+magnet
+tape
+variabl
+block

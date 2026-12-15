@@ -1,0 +1,11 @@
+adapt
+optim
+code
+gener
+arithmet
+express
+instruct
+set
+present
+dai
+comput

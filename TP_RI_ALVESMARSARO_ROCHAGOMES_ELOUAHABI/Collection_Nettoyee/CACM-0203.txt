@@ -1,0 +1,4 @@
+decod
+combin
+integ
+time

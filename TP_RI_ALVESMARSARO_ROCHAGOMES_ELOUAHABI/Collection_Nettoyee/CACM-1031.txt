@@ -1,0 +1,17 @@
+note
+start
+newton
+raphson
+method
+determin
+suitabl
+initi
+estim
+root
+equat
+mean
+comput
+root
+sequenc
+relat
+equat

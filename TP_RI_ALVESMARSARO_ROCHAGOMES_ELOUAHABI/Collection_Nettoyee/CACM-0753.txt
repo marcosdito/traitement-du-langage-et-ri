@@ -1,0 +1,9 @@
+procedur
+convert
+logic
+tabl
+condit
+effici
+sequenc
+test
+instruct

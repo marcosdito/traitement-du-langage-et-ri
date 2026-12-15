@@ -1,0 +1,6 @@
+bmd
+bmdp
+seri
+statist
+comput
+program

@@ -1,0 +1,6 @@
+reciproc
+gamma
+function
+real
+argument
+algorithm

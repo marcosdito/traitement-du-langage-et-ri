@@ -1,0 +1,6 @@
+multi
+dimension
+squar
+polynomi
+curv
+fit

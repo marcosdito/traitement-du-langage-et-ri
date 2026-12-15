@@ -1,0 +1,6 @@
+autom
+plot
+flow
+chart
+small
+comput

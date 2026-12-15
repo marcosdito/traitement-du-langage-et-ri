@@ -1,0 +1,8 @@
+binari
+arithmet
+discret
+variabl
+word
+length
+serial
+comput

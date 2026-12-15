@@ -1,0 +1,4 @@
+zero
+complex
+polynomi
+algorithm

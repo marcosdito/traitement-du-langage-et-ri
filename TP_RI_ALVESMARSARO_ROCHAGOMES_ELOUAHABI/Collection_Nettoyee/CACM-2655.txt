@@ -1,0 +1,6 @@
+subprogram
+curv
+fit
+spline
+tension
+algorithm

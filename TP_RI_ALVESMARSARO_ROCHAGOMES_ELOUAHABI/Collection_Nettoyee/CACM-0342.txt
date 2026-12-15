@@ -1,0 +1,6 @@
+solut
+polynomi
+equat
+barstow
+hitchcock
+algorithm

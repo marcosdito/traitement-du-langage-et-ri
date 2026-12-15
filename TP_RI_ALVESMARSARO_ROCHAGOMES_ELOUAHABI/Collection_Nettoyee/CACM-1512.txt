@@ -1,0 +1,6 @@
+solut
+simultan
+non
+linear
+equat
+algorithm

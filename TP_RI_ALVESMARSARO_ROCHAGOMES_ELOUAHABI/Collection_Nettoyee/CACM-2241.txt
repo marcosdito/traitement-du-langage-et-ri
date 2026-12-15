@@ -1,0 +1,8 @@
+product
+type
+point
+gauss
+legendr
+simpson
+integr
+algorithm

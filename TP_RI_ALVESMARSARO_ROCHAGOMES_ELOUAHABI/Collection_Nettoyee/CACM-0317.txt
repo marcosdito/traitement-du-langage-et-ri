@@ -1,0 +1,6 @@
+approxim
+curv
+line
+segment
+dynam
+program

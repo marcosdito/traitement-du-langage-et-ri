@@ -1,0 +1,17 @@
+algorithm
+reason
+equal
+simpl
+techniqu
+reason
+equal
+fast
+complet
+ground
+formula
+function
+symbol
+equal
+present
+proof
+correct

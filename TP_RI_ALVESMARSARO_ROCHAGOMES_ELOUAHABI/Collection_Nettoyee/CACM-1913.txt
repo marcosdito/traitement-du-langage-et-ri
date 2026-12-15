@@ -1,0 +1,5 @@
+polygamma
+function
+arbitrari
+precis
+algorithm

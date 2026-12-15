@@ -1,0 +1,6 @@
+modular
+data
+process
+system
+written
+cobol

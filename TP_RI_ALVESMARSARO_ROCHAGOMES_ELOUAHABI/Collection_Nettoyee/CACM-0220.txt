@@ -1,0 +1,5 @@
+method
+comput
+squar
+root
+divis

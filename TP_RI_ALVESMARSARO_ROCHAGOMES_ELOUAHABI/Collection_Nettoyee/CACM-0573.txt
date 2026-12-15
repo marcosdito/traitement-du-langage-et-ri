@@ -1,0 +1,6 @@
+remov
+item
+chain
+link
+list
+algorithm

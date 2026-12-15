@@ -1,0 +1,6 @@
+dynam
+storag
+alloc
+inform
+retriev
+system

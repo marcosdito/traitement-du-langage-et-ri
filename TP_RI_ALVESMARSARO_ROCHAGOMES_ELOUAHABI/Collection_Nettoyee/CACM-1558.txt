@@ -1,0 +1,6 @@
+gener
+permut
+pseudo
+lexicograph
+order
+algorithm

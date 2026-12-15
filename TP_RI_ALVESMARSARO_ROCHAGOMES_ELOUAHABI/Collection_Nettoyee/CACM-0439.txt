@@ -1,0 +1,7 @@
+line
+digit
+comput
+measur
+neurolog
+control
+system

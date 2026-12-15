@@ -1,0 +1,6 @@
+zero
+real
+polynomi
+result
+procedur
+algorithm

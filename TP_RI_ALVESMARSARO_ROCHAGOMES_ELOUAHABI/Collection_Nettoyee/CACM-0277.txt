@@ -1,0 +1,6 @@
+problem
+storag
+alloc
+multiprocessor
+multiprogram
+system

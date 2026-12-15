@@ -1,0 +1,7 @@
+radic
+invers
+quasi
+random
+point
+sequenc
+algorithm

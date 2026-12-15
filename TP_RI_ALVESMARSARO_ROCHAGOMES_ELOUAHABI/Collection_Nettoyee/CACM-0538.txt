@@ -1,0 +1,7 @@
+quantum
+mechan
+integr
+slater
+type
+orbit
+algorithm

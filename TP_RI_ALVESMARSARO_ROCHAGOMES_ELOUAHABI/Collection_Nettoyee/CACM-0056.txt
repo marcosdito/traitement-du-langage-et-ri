@@ -1,0 +1,5 @@
+propos
+standard
+flow
+chart
+symbol

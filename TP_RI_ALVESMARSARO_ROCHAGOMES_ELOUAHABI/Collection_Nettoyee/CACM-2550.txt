@@ -1,0 +1,8 @@
+multidimension
+mont
+carlo
+quadratur
+adapt
+stratifi
+sampl
+algorithm
