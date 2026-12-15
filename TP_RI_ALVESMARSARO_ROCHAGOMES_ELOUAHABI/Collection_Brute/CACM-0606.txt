@@ -1,0 +1,1 @@
+A Method for Eliminating Ambiguity Due to Signal Coincidence in Digital Design

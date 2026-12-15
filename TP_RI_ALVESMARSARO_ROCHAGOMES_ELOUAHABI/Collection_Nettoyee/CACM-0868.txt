@@ -1,0 +1,6 @@
+suggest
+method
+make
+fuller
+string
+algol

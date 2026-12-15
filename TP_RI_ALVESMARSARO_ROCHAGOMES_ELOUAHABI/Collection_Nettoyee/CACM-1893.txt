@@ -1,0 +1,7 @@
+root
+polynomi
+root
+squar
+result
+routin
+algorithm

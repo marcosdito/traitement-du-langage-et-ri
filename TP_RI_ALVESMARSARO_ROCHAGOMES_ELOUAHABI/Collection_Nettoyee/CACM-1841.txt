@@ -1,0 +1,6 @@
+prime
+number
+gener
+treesort
+principl
+algorithm

@@ -1,0 +1,1 @@
+Functions Realizable with Word-Parallel Logical and Two's-Complement Addition Instructions

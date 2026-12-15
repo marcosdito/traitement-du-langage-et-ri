@@ -1,0 +1,5 @@
+simpson
+rule
+multipl
+integr
+algorithm

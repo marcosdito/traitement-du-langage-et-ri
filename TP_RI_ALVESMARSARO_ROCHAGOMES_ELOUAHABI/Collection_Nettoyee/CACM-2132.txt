@@ -1,0 +1,6 @@
+rapid
+comput
+coeffici
+interpol
+formula
+algorithm

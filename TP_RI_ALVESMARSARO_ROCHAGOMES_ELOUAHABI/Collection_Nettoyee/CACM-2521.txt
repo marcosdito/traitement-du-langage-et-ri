@@ -1,0 +1,6 @@
+ten
+subroutin
+manipul
+chebyshev
+seri
+algorithm

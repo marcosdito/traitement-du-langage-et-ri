@@ -1,0 +1,6 @@
+eigenvalu
+real
+symmetr
+tridiagon
+matrix
+algorithm

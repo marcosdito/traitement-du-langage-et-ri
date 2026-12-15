@@ -1,0 +1,6 @@
+find
+minimum
+rout
+network
+turn
+penalti

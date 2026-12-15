@@ -1,0 +1,7 @@
+binari
+convers
+fix
+decim
+precis
+decim
+fraction

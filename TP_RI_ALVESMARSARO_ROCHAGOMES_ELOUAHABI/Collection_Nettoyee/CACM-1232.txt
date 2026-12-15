@@ -1,0 +1,9 @@
+represent
+standard
+ecma
+bit
+code
+punch
+card
+ecma
+standard

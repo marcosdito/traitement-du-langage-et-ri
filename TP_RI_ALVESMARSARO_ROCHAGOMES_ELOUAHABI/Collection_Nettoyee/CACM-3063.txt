@@ -1,0 +1,4 @@
+note
+virtual
+memori
+index

@@ -1,0 +1,7 @@
+rapid
+comput
+weight
+interpolatori
+quadratur
+rule
+algorithm

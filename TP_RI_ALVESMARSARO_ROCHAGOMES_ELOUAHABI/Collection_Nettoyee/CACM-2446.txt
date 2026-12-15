@@ -1,0 +1,6 @@
+analysi
+skew
+represent
+symmetr
+group
+algorithm

@@ -1,0 +1,6 @@
+gener
+permut
+lexico
+graphic
+order
+algorithm

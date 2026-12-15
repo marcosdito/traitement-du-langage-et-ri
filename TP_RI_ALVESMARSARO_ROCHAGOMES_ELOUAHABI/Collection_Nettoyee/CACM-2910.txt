@@ -1,0 +1,6 @@
+equival
+hough
+curv
+detect
+templat
+match

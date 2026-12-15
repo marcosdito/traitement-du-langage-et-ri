@@ -1,0 +1,6 @@
+approach
+optim
+design
+storag
+paramet
+databas

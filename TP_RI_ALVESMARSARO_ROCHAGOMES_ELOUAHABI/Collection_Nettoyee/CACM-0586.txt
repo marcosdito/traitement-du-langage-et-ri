@@ -1,0 +1,7 @@
+simultan
+system
+equat
+matrix
+invers
+routin
+algorithm

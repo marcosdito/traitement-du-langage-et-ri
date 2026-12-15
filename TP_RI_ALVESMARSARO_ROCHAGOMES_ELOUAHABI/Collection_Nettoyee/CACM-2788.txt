@@ -1,0 +1,4 @@
+find
+circl
+arrai
+accumul

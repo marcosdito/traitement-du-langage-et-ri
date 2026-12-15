@@ -1,0 +1,5 @@
+binari
+pattern
+reconstruct
+project
+algorithm

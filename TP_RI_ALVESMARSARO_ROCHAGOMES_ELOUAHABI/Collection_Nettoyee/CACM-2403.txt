@@ -1,0 +1,5 @@
+procedur
+natur
+spline
+interpol
+algorithm

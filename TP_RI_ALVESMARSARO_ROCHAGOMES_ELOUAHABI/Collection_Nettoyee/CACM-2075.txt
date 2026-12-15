@@ -1,0 +1,9 @@
+discret
+newton
+method
+solv
+system
+simultan
+nonlinear
+equat
+algorithm

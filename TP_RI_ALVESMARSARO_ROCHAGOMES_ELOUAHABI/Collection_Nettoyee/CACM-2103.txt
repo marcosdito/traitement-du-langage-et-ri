@@ -1,0 +1,4 @@
+restrict
+partit
+gener
+algorithm

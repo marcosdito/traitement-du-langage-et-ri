@@ -1,0 +1,4 @@
+fit
+data
+exponenti
+algorithm

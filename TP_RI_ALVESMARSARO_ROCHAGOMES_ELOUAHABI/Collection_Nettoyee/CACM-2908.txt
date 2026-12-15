@@ -1,0 +1,5 @@
+note
+reflect
+free
+permut
+enumer

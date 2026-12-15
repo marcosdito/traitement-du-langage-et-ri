@@ -1,0 +1,8 @@
+eigenvalu
+eigenvector
+real
+symmetr
+matrix
+qr
+method
+algorithm

@@ -1,0 +1,5 @@
+properti
+classif
+method
+design
+process

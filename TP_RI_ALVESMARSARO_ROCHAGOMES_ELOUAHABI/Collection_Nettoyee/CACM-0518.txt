@@ -1,0 +1,5 @@
+magic
+squar
+odd
+order
+algorithm

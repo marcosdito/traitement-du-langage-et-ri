@@ -1,0 +1,1 @@
+Solution of simultaneous Linear Diophantine Equations (Algorithm 288 [F4])

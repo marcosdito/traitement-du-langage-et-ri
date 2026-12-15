@@ -1,0 +1,1 @@
+Considerations Relating to Purpose of FORTRAN Standardization (Appendixes to ASA FORTRAN Standard)

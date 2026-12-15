@@ -1,0 +1,8 @@
+hu
+tucker
+minimum
+redund
+alphabet
+code
+method
+algorithm

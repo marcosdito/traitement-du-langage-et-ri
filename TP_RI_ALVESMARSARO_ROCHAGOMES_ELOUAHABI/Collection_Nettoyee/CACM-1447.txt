@@ -1,0 +1,4 @@
+abscissa
+weight
+gregori
+quadratur

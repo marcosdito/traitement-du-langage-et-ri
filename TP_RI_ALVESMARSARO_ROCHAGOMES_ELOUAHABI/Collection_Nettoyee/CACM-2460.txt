@@ -1,0 +1,4 @@
+clenshaw
+curti
+quadratur
+algorithm

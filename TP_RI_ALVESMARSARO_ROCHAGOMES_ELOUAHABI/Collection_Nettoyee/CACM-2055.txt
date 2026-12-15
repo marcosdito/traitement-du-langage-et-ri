@@ -1,0 +1,7 @@
+subroutin
+perform
+situ
+transposit
+rectangular
+matrix
+algorithm

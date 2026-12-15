@@ -1,0 +1,4 @@
+posteriori
+bound
+polynomi
+algorithm

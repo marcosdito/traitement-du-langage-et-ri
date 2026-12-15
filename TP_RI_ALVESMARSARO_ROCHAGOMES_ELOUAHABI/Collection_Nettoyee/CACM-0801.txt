@@ -1,0 +1,4 @@
+squar
+solut
+constraint
+algorithm

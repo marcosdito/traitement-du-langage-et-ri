@@ -1,0 +1,6 @@
+reduct
+symmetr
+bandmatrix
+tripl
+diagon
+form

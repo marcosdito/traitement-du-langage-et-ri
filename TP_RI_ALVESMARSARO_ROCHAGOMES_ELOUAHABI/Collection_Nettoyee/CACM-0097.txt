@@ -1,0 +1,8 @@
+signal
+corp
+research
+develop
+automat
+program
+digit
+comput

@@ -1,0 +1,4 @@
+multipl
+exit
+loop
+goto

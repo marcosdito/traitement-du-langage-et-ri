@@ -1,0 +1,4 @@
+chi
+squar
+integr
+algorithm

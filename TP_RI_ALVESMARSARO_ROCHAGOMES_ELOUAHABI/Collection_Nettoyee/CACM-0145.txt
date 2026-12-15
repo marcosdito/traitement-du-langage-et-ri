@@ -1,0 +1,4 @@
+automat
+grader
+program
+class

@@ -1,0 +1,4 @@
+factori
+analysi
+varianc
+algorithm

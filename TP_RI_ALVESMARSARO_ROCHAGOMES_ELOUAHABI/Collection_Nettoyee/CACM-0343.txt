@@ -1,0 +1,6 @@
+frequent
+occur
+error
+algol
+program
+algorithm

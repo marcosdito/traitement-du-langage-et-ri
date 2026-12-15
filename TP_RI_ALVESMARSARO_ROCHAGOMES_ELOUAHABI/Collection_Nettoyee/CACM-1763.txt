@@ -1,0 +1,6 @@
+root
+low
+order
+polynomi
+equat
+algorithm

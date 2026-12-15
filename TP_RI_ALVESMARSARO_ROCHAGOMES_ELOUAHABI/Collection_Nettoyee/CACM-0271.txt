@@ -1,0 +1,7 @@
+semi
+automat
+storag
+alloc
+system
+load
+time

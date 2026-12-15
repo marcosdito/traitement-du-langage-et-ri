@@ -1,0 +1,5 @@
+characterist
+valu
+vector
+defect
+matric

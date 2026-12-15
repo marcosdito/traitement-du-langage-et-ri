@@ -1,0 +1,4 @@
+norc
+high
+speed
+printer

@@ -1,0 +1,4 @@
+normal
+curv
+integr
+algorithm

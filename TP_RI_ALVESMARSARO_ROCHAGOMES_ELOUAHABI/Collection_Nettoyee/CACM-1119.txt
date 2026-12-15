@@ -1,0 +1,6 @@
+open
+letter
+fortran
+standard
+american
+associ

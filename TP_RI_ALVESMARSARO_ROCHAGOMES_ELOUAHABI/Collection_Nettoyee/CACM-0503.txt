@@ -1,0 +1,6 @@
+ration
+root
+polynomi
+integ
+coeffici
+algorithm

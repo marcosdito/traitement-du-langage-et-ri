@@ -1,0 +1,3 @@
+legendr
+polynomi
+algorithm

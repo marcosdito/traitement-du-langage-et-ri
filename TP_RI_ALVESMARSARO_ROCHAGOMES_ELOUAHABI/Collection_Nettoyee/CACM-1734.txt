@@ -1,0 +1,6 @@
+chebyshev
+solut
+overdetermin
+linear
+system
+algorithm

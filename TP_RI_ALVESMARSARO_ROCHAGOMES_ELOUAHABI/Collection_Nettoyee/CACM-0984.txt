@@ -1,0 +1,6 @@
+report
+input
+output
+procedur
+algol
+ifip

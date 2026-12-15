@@ -1,0 +1,5 @@
+numer
+solut
+polynomi
+equat
+algorithm

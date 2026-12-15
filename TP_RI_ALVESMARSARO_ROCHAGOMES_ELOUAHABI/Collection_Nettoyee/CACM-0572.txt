@@ -1,0 +1,6 @@
+add
+item
+chain
+link
+list
+algorithm

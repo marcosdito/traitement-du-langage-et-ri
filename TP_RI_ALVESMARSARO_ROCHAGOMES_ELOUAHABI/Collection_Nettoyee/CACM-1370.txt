@@ -1,0 +1,5 @@
+linear
+equat
+exact
+solut
+algorithm

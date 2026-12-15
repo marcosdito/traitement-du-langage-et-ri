@@ -1,0 +1,4 @@
+nonrecurs
+adapt
+integr
+algorithm

@@ -1,0 +1,1 @@
+Interpolation and Smooth Curve Fitting Based on Local Procedures [E2] (Algorithm A433)

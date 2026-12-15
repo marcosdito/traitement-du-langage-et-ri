@@ -1,0 +1,7 @@
+adapt
+quadratur
+procedur
+random
+panel
+size
+algorithm

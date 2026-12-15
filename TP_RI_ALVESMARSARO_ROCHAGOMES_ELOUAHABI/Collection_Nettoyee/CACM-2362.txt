@@ -1,0 +1,4 @@
+linear
+equat
+solver
+algorithm

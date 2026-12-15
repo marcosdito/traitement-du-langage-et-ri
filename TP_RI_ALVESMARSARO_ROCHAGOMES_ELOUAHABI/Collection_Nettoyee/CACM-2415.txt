@@ -1,0 +1,7 @@
+algorithm
+automat
+numer
+integr
+finit
+interv
+algorithm

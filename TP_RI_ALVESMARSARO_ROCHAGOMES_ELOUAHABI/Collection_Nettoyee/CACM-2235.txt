@@ -1,0 +1,4 @@
+decis
+tabl
+translat
+algorithm

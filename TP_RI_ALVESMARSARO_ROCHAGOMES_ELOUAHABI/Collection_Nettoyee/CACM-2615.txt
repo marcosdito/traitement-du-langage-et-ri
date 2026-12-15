@@ -1,0 +1,7 @@
+procedur
+comput
+smooth
+interpol
+natur
+spline
+algorithm

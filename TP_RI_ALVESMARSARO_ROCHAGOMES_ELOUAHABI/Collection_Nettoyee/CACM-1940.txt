@@ -1,0 +1,7 @@
+calcul
+polynomi
+deriv
+valu
+horner
+scheme
+algorithm

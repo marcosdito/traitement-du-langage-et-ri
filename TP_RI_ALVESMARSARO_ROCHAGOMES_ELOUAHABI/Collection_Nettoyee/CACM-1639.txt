@@ -1,0 +1,4 @@
+exponenti
+curv
+fit
+algorithm

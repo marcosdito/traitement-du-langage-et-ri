@@ -1,0 +1,8 @@
+interpol
+smooth
+curv
+fit
+base
+local
+procedur
+algorithm

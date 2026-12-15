@@ -1,0 +1,9 @@
+dynam
+storag
+alloc
+atla
+comput
+includ
+automat
+back
+store

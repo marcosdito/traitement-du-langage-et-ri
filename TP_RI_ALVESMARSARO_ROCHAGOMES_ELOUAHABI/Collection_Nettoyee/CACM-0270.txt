@@ -1,0 +1,4 @@
+techniqu
+storag
+alloc
+algorithm

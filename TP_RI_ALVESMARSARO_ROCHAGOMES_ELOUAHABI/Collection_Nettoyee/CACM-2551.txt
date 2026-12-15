@@ -1,0 +1,5 @@
+mutual
+recurs
+algol
+restrict
+compil

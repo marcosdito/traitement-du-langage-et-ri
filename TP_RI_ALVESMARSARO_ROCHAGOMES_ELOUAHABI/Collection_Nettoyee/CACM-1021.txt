@@ -1,0 +1,4 @@
+conjug
+gradient
+method
+algorithm

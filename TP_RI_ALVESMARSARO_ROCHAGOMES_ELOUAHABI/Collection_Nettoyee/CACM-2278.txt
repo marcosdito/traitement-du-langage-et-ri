@@ -1,0 +1,6 @@
+foster
+inform
+storag
+retriev
+avl
+tree

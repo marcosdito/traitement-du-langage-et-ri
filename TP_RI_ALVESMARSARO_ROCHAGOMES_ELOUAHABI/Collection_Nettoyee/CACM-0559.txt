@@ -1,0 +1,6 @@
+solut
+eigenvalu
+problem
+approxim
+known
+eigenvector

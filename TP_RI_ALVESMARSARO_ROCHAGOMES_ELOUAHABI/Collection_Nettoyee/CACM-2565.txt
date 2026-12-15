@@ -1,0 +1,6 @@
+gaussian
+pseudo
+random
+number
+gener
+algorithm

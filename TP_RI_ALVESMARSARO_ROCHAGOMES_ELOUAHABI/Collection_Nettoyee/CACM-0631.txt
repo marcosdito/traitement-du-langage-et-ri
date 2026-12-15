@@ -1,0 +1,6 @@
+automat
+program
+languag
+translat
+syntact
+analysi

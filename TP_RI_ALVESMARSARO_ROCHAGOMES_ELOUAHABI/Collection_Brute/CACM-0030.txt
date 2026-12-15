@@ -1,0 +1,1 @@
+Algorithm for Analyzing Logical Statements to Produce a Truth Function Table

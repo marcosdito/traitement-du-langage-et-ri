@@ -1,0 +1,6 @@
+inform
+system
+abil
+extract
+intellig
+data

@@ -1,0 +1,6 @@
+evalu
+number
+express
+string
+english
+word

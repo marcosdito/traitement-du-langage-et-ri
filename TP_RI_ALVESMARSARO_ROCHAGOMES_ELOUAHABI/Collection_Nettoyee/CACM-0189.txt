@@ -1,0 +1,4 @@
+futur
+automat
+digit
+comput
